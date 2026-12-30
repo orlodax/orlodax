@@ -5,9 +5,7 @@
 
 I build tools for coding agents, terminal games and the occasional desktop app.
 
-| | |
-|---|---|
-| [**Claustrum**](https://github.com/orlodax/Claustrum) | Harness-neutral delegation for coding agents, one native .NET binary |
-| [**metaconcert**](https://github.com/orlodax/metaconcert) | Independent readers that catch cognitive bias |
-| [**KrissJourney**](https://github.com/orlodax/KrissJourney) | Interactive fiction in your terminal |
-| [**tks-newsletter**](https://github.com/orlodax/tks-newsletter) | Notes on working with AI coding agents, in Italian with en-US editions |
+- [**Claustrum**](https://github.com/orlodax/Claustrum): Harness-neutral delegation for coding agents, one native .NET binary
+- [**metaconcert**](https://github.com/orlodax/metaconcert): Independent readers that catch cognitive bias
+- [**KrissJourney**](https://github.com/orlodax/KrissJourney): Interactive fiction in your terminal
+- [**tks-newsletter**](https://github.com/orlodax/tks-newsletter): Notes on working with AI coding agents, in Italian with en-US editions
